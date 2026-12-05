@@ -11,12 +11,24 @@ Esta entrega contiene 70 ejercicios en 16 notebooks completos. Fecha de la entre
 
 El commit y su fecha real pueden consultarse en el [historial de esta entrega](https://github.com/theomba-a11y/Ejercicios_Sprint_Bootcamp_IA_Engineering/commits/main/01_Python_IA_Generativa).
 
-## Pendiente de publicar
+## Entrega 2: selección parcial de los sprints 3 y 4
 
-- Sprints 3 y 4: 71 ejercicios preparados localmente, todavía fuera de este repositorio remoto.
-- Reserva de los sprints 1 a 4: 24 ejercicios resueltos, 6 por sprint, conservados aparte.
+Fecha de preparación de esta entrega: **2026-12-05**. Se incorporan 65 ejercicios en 12 notebooks. Las versiones completas se conservan en local; la numeración original se mantiene en los apartados incluidos.
 
-La preparación local y la publicación son estados diferentes. El registro local del curso conserva el commit, la fecha de verificación y los archivos comprobados de cada subida.
+| Sprint | Terminados en local | Incluidos | Reservados | Porcentaje reservado |
+| --- | ---: | ---: | ---: | ---: |
+| 3 | 47 | 38 | 9 | 19,1 % (redondeo del 20 %) |
+| 4 | 36 | 27 | 9 | 25 % |
+
+Los índices de [Sprint 03](02_Herramientas_Avanzadas/Sprint_03/README.md) y [Sprint 04](02_Herramientas_Avanzadas/Sprint_04/README.md) detallan la selección por cuaderno. Se priorizan las bases y se reservan variantes, repaso y ampliaciones. No se asignan fechas de resolución no documentadas.
+
+El commit y su fecha real se consultan en el [historial de esta entrega](https://github.com/theomba-a11y/Ejercicios_Sprint_Bootcamp_IA_Engineering/commits/main/02_Herramientas_Avanzadas). El control local registra la publicación solo después de comprobar el remoto.
+
+Las comprobaciones de las APIs sin conexión no acreditan llamadas reales a los proveedores. Gemini requiere una clave propia y un modelo disponible.
+
+## Reserva pendiente
+
+30 ejercicios terminados: seis del sprint 1, seis del sprint 2, nueve del sprint 3 y nueve del sprint 4. Se conservan fuera del repositorio de entrega.
 
 ## Ejercicios personales: Cocina y Canciones
 

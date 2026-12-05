@@ -1,16 +1,20 @@
 # Ejercicios del Bootcamp de IA Engineering
 
-Primera entrega: **sprints 1 y 2**. Incluye **70 ejercicios en 16 notebooks de Jupyter**, con enunciados, respuestas y explicaciones. El material procede del curso de The Bridge y conserva sus atribuciones.
+Ejercicios del curso de The Bridge, con enunciados, respuestas y explicaciones en notebooks de Jupyter. Se conservan las atribuciones del material original.
 
-## Contenido de esta entrega
+Las entregas de los sprints 1 a 4 incluyen **135 ejercicios en 28 notebooks**. Son selecciones parciales: 30 ejercicios terminados se conservan en local para entregas posteriores.
 
-| Sprint | Ejercicios incluidos | Notebooks | Resueltos reservados para más adelante |
+## Contenido por sprint
+
+| Sprint | Ejercicios incluidos | Notebooks | Reservados |
 | --- | ---: | ---: | ---: |
 | [01: fundamentos de Python](01_Python_IA_Generativa/Sprint_01/README.md) | 32 | 9 | 6 |
 | [02: colecciones, funciones y objetos](01_Python_IA_Generativa/Sprint_02/README.md) | 38 | 7 | 6 |
-| **Total** | **70** | **16** | **12** |
+| [03: módulos, NumPy y pandas](02_Herramientas_Avanzadas/Sprint_03/README.md) | 38 | 6 | 9 |
+| [04: HTTP, APIs y modelos generativos](02_Herramientas_Avanzadas/Sprint_04/README.md) | 27 | 6 | 9 |
+| **Total** | **135** | **28** | **30** |
 
-Los sprints 3 y 4 y los ejercicios reservados no forman parte de esta entrega.
+En los sprints 3 y 4 se conserva la numeración original y se omiten los apartados reservados. Los índices muestran qué ejercicios quedan para futuras entregas. El historial conserva las fechas reales de publicación.
 
 ## Cómo revisar los notebooks
 
@@ -19,9 +23,9 @@ Los sprints 3 y 4 y los ejercicios reservados no forman parte de esta entrega.
 3. Instala las dependencias de `requirements.txt` en un entorno virtual y selecciona ese entorno como kernel.
 4. Ejecuta las celdas en orden. Los ejemplos con `input()` pedirán datos. Las imágenes locales necesarias conservan sus rutas relativas.
 
-Los notebooks se incluyen completos. Las salidas y contadores de ejecución se han limpiado en estas copias; los resultados se generan al ejecutarlas. Las versiones verificadas con sus ejecuciones se conservan en local.
+Los notebooks de los sprints 1 y 2 se incluyen completos en su selección; los de los sprints 3 y 4 contienen únicamente los apartados elegidos para esta entrega. Las salidas y contadores de ejecución se han limpiado en estas copias; los resultados se generan al ejecutarlas. Las versiones verificadas con sus ejecuciones se conservan en local.
 
-La lista de dependencias también contempla posteriores entregas del curso. Los ejemplos de esta tanda no necesitan claves de API.
+Los sprints 1 y 2 no necesitan claves de API. En el sprint 3, Euro2012 descarga un CSV público; los demás datos necesarios están incluidos. En el sprint 4, los ejercicios HTTP necesitan conexión para consultar los servicios, y las llamadas reales a Gemini requieren `GEMINI_API_KEY` y un modelo disponible configurado mediante `GEMINI_MODEL`. Consulta `.env.example`; no guardes claves dentro de los notebooks ni las publiques. Las alternativas locales y simulaciones están identificadas en el código.
 
 ## Registro de entregas
 
