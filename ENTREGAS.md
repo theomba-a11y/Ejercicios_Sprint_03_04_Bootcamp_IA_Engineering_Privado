@@ -17,3 +17,7 @@ El commit y su fecha real pueden consultarse en el [historial de esta entrega](h
 - Reserva de los sprints 1 a 4: 24 ejercicios resueltos, 6 por sprint, conservados aparte.
 
 La preparación local y la publicación son estados diferentes. El registro local del curso conserva el commit, la fecha de verificación y los archivos comprobados de cada subida.
+
+## Ejercicios personales: Cocina y Canciones
+
+Incorporados el **2026-12-05** en [Ejercicios_Personales](Ejercicios_Personales/README.md). Incluyen un script de cocina y tres módulos de canciones, junto con documentación y datos ficticios de ejemplo. Sus README describen las comprobaciones realizadas y las limitaciones actuales. Esta incorporación no cambia el recuento de ejercicios publicados de los sprints.

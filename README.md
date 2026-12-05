@@ -26,3 +26,7 @@ La lista de dependencias también contempla posteriores entregas del curso. Los 
 ## Registro de entregas
 
 Consulta [ENTREGAS.md](ENTREGAS.md) para distinguir esta tanda del material reservado. Repositorio: [Ejercicios_Sprint_Bootcamp_IA_Engineering](https://github.com/theomba-a11y/Ejercicios_Sprint_Bootcamp_IA_Engineering).
+
+## Ejercicios personales
+
+En [Ejercicios_Personales](Ejercicios_Personales/README.md) están los proyectos de [Cocina](Ejercicios_Personales/Cocina/README.md) y [Canciones](Ejercicios_Personales/Canciones/README.md), con instrucciones de ejecución. Se mantienen aparte del recuento de ejercicios de los sprints.
