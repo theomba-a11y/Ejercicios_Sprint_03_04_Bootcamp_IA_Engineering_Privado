@@ -21,3 +21,7 @@ La preparación local y la publicación son estados diferentes. El registro loca
 ## Ejercicios personales: Cocina y Canciones
 
 Incorporados el **2026-12-05** en [Ejercicios_Personales](Ejercicios_Personales/README.md). Incluyen un script de cocina y tres módulos de canciones, junto con documentación y datos ficticios de ejemplo. Sus README describen las comprobaciones realizadas y las limitaciones actuales. Esta incorporación no cambia el recuento de ejercicios publicados de los sprints.
+
+## Prácticas iniciales de Git
+
+Incorporadas el **2026-12-05** en [Practicas_Git](Practicas_Git/README.md): `MI_PRIMER_GIT` (contenido de `develop` y copia de `main`), `mi-proyecto` y `TallerGit`. Los diez archivos de origen conservan exactamente su contenido. Los repositorios de origen y su historial permanecen disponibles; esta incorporación no modifica los recuentos de ejercicios por sprint.

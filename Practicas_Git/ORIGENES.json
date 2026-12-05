@@ -1,0 +1,121 @@
+{
+  "incorporated_on": "2026-12-05",
+  "sources": [
+    {
+      "repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "develop",
+      "commit": "a515513e34383f68d6f7e5c9d2c39bc88c4b0535",
+      "destination": "Primeros_pasos"
+    },
+    {
+      "repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "main",
+      "commit": "fe4a1cc4a64e09c4029f239995d9243bc4b275da",
+      "destination": "Primeros_pasos/versiones/main"
+    },
+    {
+      "repository": "theomba-a11y/mi-proyecto",
+      "branch": "main",
+      "commit": "b564bff0e6f483a535369a6f04622850556ba2d0",
+      "destination": "Primer_repositorio"
+    },
+    {
+      "repository": "theomba-a11y/TallerGit",
+      "branch": "main",
+      "commit": "e3109b7ed179228fb56d5208bba507696c32af07",
+      "destination": "Taller_inicial"
+    }
+  ],
+  "files": [
+    {
+      "source_repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "develop",
+      "commit": "a515513e34383f68d6f7e5c9d2c39bc88c4b0535",
+      "source_path": "notebooks/git_masterclass.ipynb",
+      "destination": "Practicas_Git/Primeros_pasos/notebooks/git_masterclass.ipynb",
+      "sha256": "ec302c139080d9013107a051b779cbae49505898bd4cd084a8d504547efc4310",
+      "git_blob": "e4e20d6503915746d6230bdbba0cc29536fc8d42"
+    },
+    {
+      "source_repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "develop",
+      "commit": "a515513e34383f68d6f7e5c9d2c39bc88c4b0535",
+      "source_path": "programa.py",
+      "destination": "Practicas_Git/Primeros_pasos/programa.py",
+      "sha256": "49b39558b1d3eeb4b0f0cfc00045d3b3d679d32e471446ed5fe173adc19407c9",
+      "git_blob": "047b053f515aa66b0df532fa6849a3e05c024901"
+    },
+    {
+      "source_repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "develop",
+      "commit": "a515513e34383f68d6f7e5c9d2c39bc88c4b0535",
+      "source_path": "programa_version1.py",
+      "destination": "Practicas_Git/Primeros_pasos/programa_version1.py",
+      "sha256": "51ff679400fa837c6e86aadb45090af8a613212c44860167aea2a4ec3717eaae",
+      "git_blob": "a83c13d48389d32a2bf04bb6445dbb95509c1658"
+    },
+    {
+      "source_repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "main",
+      "commit": "fe4a1cc4a64e09c4029f239995d9243bc4b275da",
+      "source_path": "programa.py",
+      "destination": "Practicas_Git/Primeros_pasos/versiones/main/programa.py",
+      "sha256": "e7d53c7b1f4f3a2ec41d23b92979a92f93837876c62862e32ab8775cc433f5ca",
+      "git_blob": "ed1c831e087f3d17a33d301185bfb96f7f523fe1"
+    },
+    {
+      "source_repository": "theomba-a11y/MI_PRIMER_GIT",
+      "branch": "main",
+      "commit": "fe4a1cc4a64e09c4029f239995d9243bc4b275da",
+      "source_path": "programa_version1.py",
+      "destination": "Practicas_Git/Primeros_pasos/versiones/main/programa_version1.py",
+      "sha256": "51ff679400fa837c6e86aadb45090af8a613212c44860167aea2a4ec3717eaae",
+      "git_blob": "a83c13d48389d32a2bf04bb6445dbb95509c1658"
+    },
+    {
+      "source_repository": "theomba-a11y/mi-proyecto",
+      "branch": "main",
+      "commit": "b564bff0e6f483a535369a6f04622850556ba2d0",
+      "source_path": ".gitignore",
+      "destination": "Practicas_Git/Primer_repositorio/.gitignore",
+      "sha256": "69aa73cf5bc3377a7d97f2e8d2bb773195815efe225af7f1be6f5b9306bbe14f",
+      "git_blob": "4c49bd78f1d08f2bc09fa0bd8191ed38b7dce5e3"
+    },
+    {
+      "source_repository": "theomba-a11y/mi-proyecto",
+      "branch": "main",
+      "commit": "b564bff0e6f483a535369a6f04622850556ba2d0",
+      "source_path": "README.md",
+      "destination": "Practicas_Git/Primer_repositorio/README.md",
+      "sha256": "8a28c7a465645c4454154b79472d44a2ca4c844fa0969145059efa6546ca3871",
+      "git_blob": "c1184ca01039fd9a8d2fff81780c55459eeffda2"
+    },
+    {
+      "source_repository": "theomba-a11y/TallerGit",
+      "branch": "main",
+      "commit": "e3109b7ed179228fb56d5208bba507696c32af07",
+      "source_path": "Git Mola",
+      "destination": "Practicas_Git/Taller_inicial/Git Mola",
+      "sha256": "374aad7b6b0701d7911e13834e550fef09d36621e8f64bdba6b4380cbb26e39e",
+      "git_blob": "211469753aa448084263e391a392e103427c7af4"
+    },
+    {
+      "source_repository": "theomba-a11y/TallerGit",
+      "branch": "main",
+      "commit": "e3109b7ed179228fb56d5208bba507696c32af07",
+      "source_path": "LICENSE",
+      "destination": "Practicas_Git/Taller_inicial/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "git_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "source_repository": "theomba-a11y/TallerGit",
+      "branch": "main",
+      "commit": "e3109b7ed179228fb56d5208bba507696c32af07",
+      "source_path": "README.md",
+      "destination": "Practicas_Git/Taller_inicial/README.md",
+      "sha256": "9e880a37dc6d19e272ac4dedfbd85d6124471cab0f9bb942341f428ef9e5ba53",
+      "git_blob": "d2f9524678254261eb27afce39e7f1c871cf0b19"
+    }
+  ]
+}

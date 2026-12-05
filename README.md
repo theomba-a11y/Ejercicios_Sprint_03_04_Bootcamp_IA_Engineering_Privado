@@ -30,3 +30,7 @@ Consulta [ENTREGAS.md](ENTREGAS.md) para distinguir esta tanda del material rese
 ## Ejercicios personales
 
 En [Ejercicios_Personales](Ejercicios_Personales/README.md) están los proyectos de [Cocina](Ejercicios_Personales/Cocina/README.md) y [Canciones](Ejercicios_Personales/Canciones/README.md), con instrucciones de ejecución. Se mantienen aparte del recuento de ejercicios de los sprints.
+
+## Prácticas de Git
+
+En [Practicas_Git](Practicas_Git/README.md) se reúnen los primeros ejercicios de `MI_PRIMER_GIT`, `mi-proyecto` y `TallerGit`, con sus versiones y referencias de origen.
