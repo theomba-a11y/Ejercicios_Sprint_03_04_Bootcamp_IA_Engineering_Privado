@@ -1,2 +1,0 @@
-Neon,Artista de ejemplo,Pop,1500,2024
-Otra cancion,Grupo de ejemplo,Rock,2000,2025

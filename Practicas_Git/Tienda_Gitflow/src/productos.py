@@ -1,1 +1,0 @@
-productos = ["Ordenador", "Teclado", "Ratón"]
