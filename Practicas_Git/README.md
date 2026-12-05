@@ -5,7 +5,7 @@ Aquí están reunidos los ejercicios de los primeros repositorios, incorporados 
 | Carpeta | Contenido | Repositorio de origen |
 | --- | --- | --- |
 | [Primeros_pasos](Primeros_pasos/README.md) | Programas Python, versiones anteriores y guía de Git del curso. | [MI_PRIMER_GIT](https://github.com/theomba-a11y/MI_PRIMER_GIT) |
-| [Primer_repositorio](Primer_repositorio/README.md) | README inicial y `.gitignore` para practicar commits, push y pull. | [mi-proyecto](https://github.com/theomba-a11y/mi-proyecto) |
+| [Primer_repositorio](Primer_repositorio/README.md) | README inicial y `.gitignore` para practicar commits, push y pull. | [Mis_Proyectos](https://github.com/theomba-a11y/Mis_Proyectos) |
 | [Taller_inicial](Taller_inicial/README.md) | Primer archivo de prueba y documentación del taller. | [TallerGit](https://github.com/theomba-a11y/TallerGit) |
 | [Tienda_Gitflow](Tienda_Gitflow/README.md) | Catálogo, carrito y práctica de ramas, releases y hotfix. | Repositorio local `tienda-online` |
 
