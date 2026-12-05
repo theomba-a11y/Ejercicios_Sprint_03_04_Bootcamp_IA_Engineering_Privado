@@ -24,6 +24,15 @@
       "branch": "main",
       "commit": "e3109b7ed179228fb56d5208bba507696c32af07",
       "destination": "Taller_inicial"
+    },
+    {
+      "repository": "tienda-online (repositorio local)",
+      "branch": "main",
+      "commit": "17d366e80bbc11483a2e0b3600f1cf73cc331d14",
+      "destination": "Tienda_Gitflow",
+      "branches_preserved": 7,
+      "tags_preserved": 3,
+      "commits_preserved": 14
     }
   ],
   "files": [
@@ -116,6 +125,46 @@
       "destination": "Practicas_Git/Taller_inicial/README.md",
       "sha256": "9e880a37dc6d19e272ac4dedfbd85d6124471cab0f9bb942341f428ef9e5ba53",
       "git_blob": "d2f9524678254261eb27afce39e7f1c871cf0b19"
+    },
+    {
+      "source_repository": "tienda-online (repositorio local)",
+      "branch": "main",
+      "commit": "17d366e80bbc11483a2e0b3600f1cf73cc331d14",
+      "source_path": "README.md",
+      "destination": "Practicas_Git/Tienda_Gitflow/README.md",
+      "sha256": "228d0ac738e4b371dca696192da06158c08fd7c2a094d3d4cc3212e7af44b253",
+      "source_git_blob": "cfbc2bf366e7f0337548454a8db7e2151df7f9ed",
+      "unchanged_from_source": false
+    },
+    {
+      "source_repository": "tienda-online (repositorio local)",
+      "branch": "main",
+      "commit": "17d366e80bbc11483a2e0b3600f1cf73cc331d14",
+      "source_path": "VERSION",
+      "destination": "Practicas_Git/Tienda_Gitflow/VERSION",
+      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
+      "source_git_blob": "9084fa2f716a7117829f3f32a5f4cef400e02903",
+      "unchanged_from_source": true
+    },
+    {
+      "source_repository": "tienda-online (repositorio local)",
+      "branch": "main",
+      "commit": "17d366e80bbc11483a2e0b3600f1cf73cc331d14",
+      "source_path": "src/carrito.py",
+      "destination": "Practicas_Git/Tienda_Gitflow/src/carrito.py",
+      "sha256": "9c568739ddf9e34d7c7d9d49d1cc44e87e334791e08fa1ba56a80ccd123e4ab9",
+      "source_git_blob": "3650d3bfc6e369cff412c5f2331acb1fe526bd7c",
+      "unchanged_from_source": true
+    },
+    {
+      "source_repository": "tienda-online (repositorio local)",
+      "branch": "main",
+      "commit": "17d366e80bbc11483a2e0b3600f1cf73cc331d14",
+      "source_path": "src/productos.py",
+      "destination": "Practicas_Git/Tienda_Gitflow/src/productos.py",
+      "sha256": "8e2814a0d8c86a53c29d6f23da92d449745122784557fa5312357af0d35ea380",
+      "source_git_blob": "f8172f07b5fd93990e181d7131e651bbc910a01d",
+      "unchanged_from_source": true
     }
   ]
 }

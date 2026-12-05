@@ -1,0 +1,1 @@
+productos = ["Ordenador", "Teclado", "Ratón"]

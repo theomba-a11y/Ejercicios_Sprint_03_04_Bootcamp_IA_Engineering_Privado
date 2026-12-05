@@ -25,3 +25,7 @@ Incorporados el **2026-12-05** en [Ejercicios_Personales](Ejercicios_Personales/
 ## Prácticas iniciales de Git
 
 Incorporadas el **2026-12-05** en [Practicas_Git](Practicas_Git/README.md): `MI_PRIMER_GIT` (contenido de `develop` y copia de `main`), `mi-proyecto` y `TallerGit`. Los diez archivos de origen conservan exactamente su contenido. Los repositorios de origen y su historial permanecen disponibles; esta incorporación no modifica los recuentos de ejercicios por sprint.
+
+## Práctica Tienda Gitflow
+
+Incorporada el **2026-12-05** en [Practicas_Git/Tienda_Gitflow](Practicas_Git/Tienda_Gitflow/README.md), con la versión 1.1.0 del catálogo y carrito. Se conserva un registro de sus 14 commits, siete ramas y tres etiquetas; el repositorio local original permanece intacto. No modifica el recuento de ejercicios publicados de los sprints.
