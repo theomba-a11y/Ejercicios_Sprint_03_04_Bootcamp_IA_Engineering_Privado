@@ -1,0 +1,19 @@
+# Registro de entregas
+
+## Entrega 1: sprints 1 y 2
+
+Esta entrega contiene 70 ejercicios en 16 notebooks completos. Fecha de la entrega: **2026-12-05**.
+
+| Sprint | Incluidos | Resueltos reservados fuera de esta entrega |
+| --- | ---: | ---: |
+| 1 | 32 | 6 |
+| 2 | 38 | 6 |
+
+El commit y su fecha real pueden consultarse en el [historial de esta entrega](https://github.com/theomba-a11y/Ejercicios_Sprint_Bootcamp_IA_Engineering/commits/main/01_Python_IA_Generativa).
+
+## Pendiente de publicar
+
+- Sprints 3 y 4: 71 ejercicios preparados localmente, todavía fuera de este repositorio remoto.
+- Reserva de los sprints 1 a 4: 24 ejercicios resueltos, 6 por sprint, conservados aparte.
+
+La preparación local y la publicación son estados diferentes. El registro local del curso conserva el commit, la fecha de verificación y los archivos comprobados de cada subida.

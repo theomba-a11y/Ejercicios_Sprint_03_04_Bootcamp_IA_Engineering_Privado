@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+*.zip
+*.bundle
+RESERVADOS_NO_SUBIR/
+registro_entregas.json
